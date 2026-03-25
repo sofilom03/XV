@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mis XV 💖</title>
+  <style>
+    body {
+      font-family: 'Arial';
+      text-align: center;
+      background: linear-gradient(#ffd1dc, #fff);
+      color: #333;
+      padding: 20px;
+    }
+    h1 { color: #d81b60; font-size: 40px; }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    }
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #d81b60;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Mis XV 🎉</h1>
+  <p>Te invito a celebrar este día tan especial conmigo</p>
+
+  <p><strong>Fecha:</strong> 15 de julio</p>
+  <p><strong>Hora:</strong> 7:00 PM</p>
+  <p><strong>Lugar:</strong> Salón Elegance</p>
+
+  <a href="https://wa.me/57TU_NUMERO">Confirmar asistencia</a>
+</div>
+
+</body>
+</html>
